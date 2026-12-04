@@ -18,18 +18,6 @@ python manage.py migrate
 python manage.py seed_demo
 python manage.py runserver
 ```
-
-### Linux / macOS
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-python manage.py migrate
-python manage.py seed_demo
-python manage.py runserver
-```
-
 Acesse http://127.0.0.1:8000/
 
 ## 3. Contas fictícias da demonstração
